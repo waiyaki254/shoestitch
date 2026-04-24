@@ -1,2 +1,2 @@
-# shoestitch
+# soleandstitch
 a shoe website
